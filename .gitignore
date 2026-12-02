@@ -1,0 +1,6 @@
+devops
+devops.pub
+*.pem
+.env
+__pycache__/
+*.pyc
